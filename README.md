@@ -1,6 +1,6 @@
 # popupnightmame
 
-**A reminder app inspired _a little_ by back to the future, that is not a reminder app, but more of a scammy popup site.**
+**A reminder app inspired _a little_ by back to the future, that is not a reminder app, but more of a scammy popup site, plus doesnt even remind at this point...**
 
 > A project _specifically_ for Hideout by Hack Club.
 
