@@ -6,8 +6,12 @@
 
 ## background info :)
 
-> just wait! this project is **_still_** in development!! i know ur excited... or maybe not, thats fine :).
+> "fahhhh" - my website
+
+With a major epilepsy warning, jumpscare music, and many overarching popups, this will make you more worried about your computer, than your own computer. i really enjoyed creating this website, and creating the sounds and just everything to be honest! the hardest hurdle about this project is actually adding the popups that show.
+
+brb i forgot to add the updates to the code
 
 ## installation guide :)
 
-> just wait! this project is **_still_** in development!! i know ur excited... or maybe not, thats fine :).
+> just wait! ill add to this soon
