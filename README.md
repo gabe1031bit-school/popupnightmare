@@ -2,7 +2,7 @@
 
 **A reminder app inspired _a little_ by back to the future, that is not a reminder app, but more of a scammy popup site, plus doesnt even remind at this point...**
 
-> A project _specifically_ for Grandma by Hack Club.
+> A project _specifically_ for Grandma by Hack Club. (this project USED to be for Hideout, but now for Grandma. this has not been shipped yet to Hideout.
 
 ## background info :)
 
